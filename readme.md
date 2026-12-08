@@ -4,3 +4,12 @@
 
 </div>
 
+## About Me 👨‍💻
+
+```yaml
+name: Shiliaiwei
+role: Developer
+currently:
+  - Building projects
+  - Learning new technologies
+```
