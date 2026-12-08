@@ -1,7 +1,7 @@
 # Hi, I'm Vi
 alias: 史力爱卫
 
-### Hands-on back-end and infrastructure developer who owns systems end to end, from design and architecture to deployment and operations.
+### Hands-on back-end and infrastructure developer who owns systems end to end, from design and architecture to deployment and operations. Everything i act as ... manager 
 
 ## About Me
 
