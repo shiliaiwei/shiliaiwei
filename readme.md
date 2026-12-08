@@ -6,7 +6,7 @@
 </div>
 
  # Current Status: Operations
-### Hands-on back-end and infrastructure engineer in Total Operations   active across system architecture, back-end APIs, edge infrastructure, CI/CD, production deployment, and release management.
+### Hands-on back-end and infrastructure engineer working across architecture, APIs, edge, CI/CD, and release management.
 
 ## About Me
 
