@@ -1,7 +1,12 @@
-# Hi, I'm Vi
-alias: 史力爱卫
+<div align="center">
 
-### Hands-on back-end and infrastructure developer who owns systems end to end, from design and architecture to deployment and operations. Everything i act as ... manager 
+# Hi, I'm Vi
+**alias:** 史力爱卫
+
+</div>
+
+ # Current Status: Operations
+### Hands-on back-end and infrastructure engineer in Total Operations   active across system architecture, back-end APIs, edge infrastructure, CI/CD, production deployment, and release management.
 
 ## About Me
 
