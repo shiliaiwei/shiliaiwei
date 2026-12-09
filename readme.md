@@ -5,63 +5,29 @@
 
 </div>
 
- # Status: Operations
 ### Hands-on back-end and infrastructure engineer working across architecture, APIs, edge, CI/CD, and release management.
 
 ## About Me
 
-```yaml
-name: 史力爱卫
-role: Hands-on back-end and infrastructure developer, from design to deployment
-
-currently_working_on: >
-  My team and I are writing a research thesis while I learn
-  agentic AI and how to automate workflows with it.
-
-current_research:
-  - Infrastructure
-
-currently_learning:
-  - RESTful APIs
-  - Backend infrastructure
-  - Deployment management
-
-looking_to_collaborate_on:
-  - Applied research on agentic systems with engineers who care about reliability
-
-looking_for_help_with:
-  - Setting up reliable deployment pipelines and infrastructure
-
-ask_me_about:
-  - Web design
-  - Writing effective prompts for agentic AI
-
-reach_me: "aiwei.alias@atomicmail.io"
-fun_fact: "I'm always rebuilding my side projects from scratch to see what I'd do differently."
-
-profile: "https://shiliaiwei.github.io/"
-current_development: "https://snpinternationalschool.tech/"
-```
+- **Role:** Hands-on back-end and infrastructure developer, from design to deployment
+- **Working on:** A research thesis with my team, while learning agentic AI and how to automate workflows with it
+- **Current research:** Infrastructure
+- **Learning:** RESTful APIs, backend infrastructure, deployment management
+- **Looking to collaborate on:** Applied research on agentic systems with engineers who care about reliability
+- **Looking for help with:** Setting up reliable deployment pipelines and infrastructure
+- **Ask me about:** Web design, writing effective prompts for agentic AI
+- **Reach me:** aiwei.alias@atomicmail.io
+- **Fun fact:** I'm always rebuilding my side projects from scratch to see what I'd do differently.
 
 ## Recent Achievements
 
-```yaml
-mentor_award:
-  title: Mentor Winner
-  impact: Helped young women reach top national achievement in Cambodia
-  summary: >
-    Guided student teams through business, project management, and
-    technical work, supporting them to reach national-level recognition.
- 
+- **Mentor Winner:** Guided student teams through business, project management, and technical work, helping them reach national-level recognition in Cambodia.
+- **Computer Networking Certification** (August 2024 to October 2024), issued by a Cambodian training program.
 
-certification:
+## Links
 
-  title: Computer Networking
-  period: August 2024 to October 2024
-  issued_by: Cambodian training program
-
-  see more...
-```
+- Profile: https://shiliaiwei.github.io/
+- Current development: https://snpinternationalschool.tech/
 
 <div align="center">
 
