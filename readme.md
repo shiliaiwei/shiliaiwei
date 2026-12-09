@@ -26,8 +26,12 @@
 
 ## Links
 
-- Profile: https://shiliaiwei.github.io/
+
 - Current development: https://snpinternationalschool.tech/
+- learn road sign safety: https://kesararamwithdigital.tech/
+- Telegram: [@shiliaiwei](https://t.me/shiliaiwei)
+- Profile: https://shiliaiwei.github.io/
+- see more...
 
 <div align="center">
 
