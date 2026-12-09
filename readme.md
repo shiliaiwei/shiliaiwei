@@ -9,15 +9,10 @@
 
 ## About Me
 
-- **Role:** Hands-on back-end and infrastructure developer, from design to deployment
 - **Working on:** A research thesis with my team, while learning agentic AI and how to automate workflows with it
 - **Current research:** Infrastructure
 - **Learning:** RESTful APIs, backend infrastructure, deployment management
-- **Looking to collaborate on:** Applied research on agentic systems with engineers who care about reliability
-- **Looking for help with:** Setting up reliable deployment pipelines and infrastructure
-- **Ask me about:** Web design, writing effective prompts for agentic AI
-- **Reach me:** aiwei.alias@atomicmail.io
-- **Fun fact:** I'm always rebuilding my side projects from scratch to see what I'd do differently.
+
 
 ## Recent Achievements
 
