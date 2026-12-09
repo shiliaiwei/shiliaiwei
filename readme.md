@@ -23,6 +23,7 @@
 
 - **Mentor Winner:** Guided student teams through business, project management, and technical work, helping them reach national-level recognition in Cambodia.
 - **Computer Networking Certification** (August 2024 to October 2024), issued by a Cambodian training program.
+- See more... 
 
 ## Links
 
@@ -31,7 +32,7 @@
 - learn road sign safety: https://kesararamwithdigital.tech/
 - Telegram: [@shiliaiwei](https://t.me/shiliaiwei)
 - Profile: https://shiliaiwei.github.io/
-- see more...
+- See more...
 
 <div align="center">
 
