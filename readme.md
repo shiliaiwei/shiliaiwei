@@ -5,7 +5,7 @@
 
 </div>
 
- # Current Status: Operations
+ # Status: Operations
 ### Hands-on back-end and infrastructure engineer working across architecture, APIs, edge, CI/CD, and release management.
 
 ## About Me
