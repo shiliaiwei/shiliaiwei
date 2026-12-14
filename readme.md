@@ -16,8 +16,8 @@
 
 ## Recent Achievements
 
-- **Mentor Winner:** Guided student teams through business, project management, and technical work, helping them reach national-level recognition in Cambodia.
-- **Computer Networking Certification** (August 2024 to October 2024), issued by a Cambodian training program.
+- **Mentor Award Winner @Technovation:** Guided student teams through business, project management, and technical work, helping them achieve national-level recognition in Cambodia.
+- **Computer Networking Certification** (August–October 2024), issued by @mlvt-graduation-project, a Cambodian training program.
 - See more... 
 
 ## Links
