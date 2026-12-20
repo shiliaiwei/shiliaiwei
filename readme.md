@@ -25,7 +25,7 @@
 
 - Current development: https://snpinternationalschool.tech/
 - learn road sign safety: https://kesararamwithdigital.tech/
-- Telegram: [@shiliaiwei](https://t.me/shiliaiwei) [DE](snpis.eu.cc) 
+- Telegram: [@shiliaiwei](https://t.me/shiliaiwei) - snpis.eu.cc
 - 
 - Profile: https://shiliaiwei.github.io/
 - See more...
