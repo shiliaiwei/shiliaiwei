@@ -20,15 +20,16 @@
 - **Computer Networking Certification:** Successfully completed a computer networking training program and earned a certification issued by @mlvt-graduation-project, Cambodia.
 - See more... 
 
-## Links
+## Projects & Online Presence
 
 
-- Current development: https://snpinternationalschool.tech/
-- learn road sign safety: https://kesararamwithdigital.tech/
-- Telegram: [@shiliaiwei](https://t.me/shiliaiwei) 
-- 
-- Profile: https://shiliaiwei.github.io/
-- [OP](https://snpis.eu.cc)
+- [Learn Road Sign Safety](https://kesararamwithdigital.tech/)
+- [RienCode](https://riencode.eu.cc)
+- [School Website](https://snpis.eu.cc)
+- [Telegram – @shiliaiwei](https://t.me/shiliaiwei)
+- [Current Development](https://snpinternationalschool.tech/)
+
+*Building, learning, and creating through technology.*
 - See more...
 
 <div align="center">
