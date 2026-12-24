@@ -26,6 +26,7 @@
 - [Learn Road Sign Safety](https://kesararamwithdigital.tech/)
 - [RienCode](https://riencode.eu.cc)
 - [School Website](https://snpis.eu.cc)
+- [Chess](https://weichess.pages.dev/)
 - [Telegram – @shiliaiwei](https://t.me/shiliaiwei)
 - [Current Development](https://snpinternationalschool.tech/)
 
